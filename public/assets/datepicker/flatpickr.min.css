@@ -1,0 +1,23 @@
+.flatpickr-calendar {
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+    padding: 10px;
+}
+.flatpickr-day {
+    cursor: pointer;
+    width: 32px;
+    height: 32px;
+    line-height: 32px;
+    text-align: center;
+    margin: 2px;
+    border-radius: 4px;
+}
+.flatpickr-day:hover {
+    background: #eee;
+}
+.flatpickr-day.selected {
+    background: #007bff;
+    color: #fff;
+}
